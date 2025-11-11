@@ -1,0 +1,52 @@
+.card {
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card__content {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+    padding:20px;
+}
+
+.card__content-img {
+    max-width: 200px;
+}
+
+.card__content-title {
+    font-weight: bolder;
+}
+
+.card__content-desc {
+
+}
+
+.card__content-price {
+
+}
+
+.card__content-btn {
+    display: flex;
+    border-radius: 20px;
+    padding:1rem 3rem;
+    background-color: rgb(0, 0, 0);
+    color:white;
+    border: none;
+    font-weight: bolder;
+    transition: all 0.3s ease;
+    width:35%;
+    text-align: center;
+}
+
+.card__content-btn:hover {
+    background-color: cadetblue;
+    color:black;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}

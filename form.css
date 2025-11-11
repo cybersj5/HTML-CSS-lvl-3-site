@@ -1,0 +1,35 @@
+.form {
+    background-color: rgb(227, 227, 227);
+    padding: 2rem;
+    justify-content: center;
+}
+
+.form__container {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    justify-content: center;
+    align-items:normal;
+    padding-left: 2rem;
+}
+
+.form-btn {
+    border-radius: 20px;
+    border:none;
+    font-weight: bolder;
+    color:white;
+    background-color: black;
+    padding:1rem;
+    max-width:max-content;
+}
+
+.form-label {
+    font-size: larger;
+}
+
+.form-input {
+    border-radius: 20px;
+    border:none;
+    padding:20px;
+    max-width: fit-content;
+}

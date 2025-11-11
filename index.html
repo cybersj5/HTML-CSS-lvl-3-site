@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="header__logo">
+                <img class="header__logo-img" src="6444734.png" alt="Логотип магазина">
+                <h1 class="header__logo-title">Shop</h1>
+            </div>
+            
+            <nav class="header__nav">
+                <ul class="header__nav-list">
+                    <li><a class="header__nav-link" href="#main">Главная</a></li>
+                    <li><a class="header__nav-link" href="#products">Товары</a></li>
+                    <li><a class="header__nav-link" href="#form">Форма</a></li>
+                </ul>
+            </nav>
+            <div class="header__login">
+                <button class="header__login-btn header__login-btn--large">Войти</button>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="products" id="products">
+            <h1 class="products__title">Товары</h1>
+            <div class="products__container">
+                <ul class="products__list">
+                    <li>
+                        <div class="card">
+                            <div class="card__content">
+                                <img src="box.png" class="card__content-img" href="#">
+                                <p class="card__content-title">Название товара</p>
+                                <p class="card__content-desc">Длинное описание товара, примерно такого размера, а может и больше</p>
+                                <p class="card__content-price">100 руб</p>
+                                <button class="card__content-btn">В корзину</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="card">
+                            <div class="card__content">
+                                <img src="box.png" class="card__content-img" href="#">
+                                <p class="card__content-title">Название товара</p>
+                                <p class="card__content-desc">Длинное описание товара, примерно такого размера, а может и больше</p>
+                                <p class="card__content-price">100 руб</p>
+                                <button class="card__content-btn">В корзину</button>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="card">
+                            <div class="card__content">
+                                <img src="box.png" class="card__content-img" href="#">
+                                <p class="card__content-title">Название товара</p>
+                                <p class="card__content-desc">Длинное описание товара, примерно такого размера, а может и больше</p>
+                                <p class="card__content-price">100 руб</p>
+                                <button class="card__content-btn">В корзину</button>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="form" id="form">
+            <h1 class="products__title">Форма</h1>
+            <form class="form__container">
+                <label class="form-label">Email</label>
+                <input class="form-input" placeholder="Введите свой Email">
+                <button class="form-btn">Отправить</button>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <h1 class="footer__title">Shop</h1>
+        <div class="footer__container">
+            <nav class="footer__nav">
+                <ul class="footer__nav-list">
+                    <li><a href="#main" class="footer__nav-link">Главная</a></li>
+                    <li><a href="#products" class="footer__nav-link">Товары</a></li>
+                    <li><a href="#form" class="footer__nav-link">Форма</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
